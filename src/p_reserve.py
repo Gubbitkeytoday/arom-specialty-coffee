@@ -3,8 +3,8 @@ from chrome import head, nav, LOADER, FOOTER, pic
 
 LD = '''<script type="application/ld+json">
 { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://aromcoffee.co.th/"},
- {"@type":"ListItem","position":2,"name":"จองโต๊ะ","item":"https://aromcoffee.co.th/reserve.html"}]}
+ {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/"},
+ {"@type":"ListItem","position":2,"name":"จองโต๊ะ","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/reserve.html"}]}
 </script>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"FAQPage","mainEntity":[

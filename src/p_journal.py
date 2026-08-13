@@ -3,20 +3,20 @@ from chrome import head, nav, LOADER, FOOTER, pic
 
 LD = '''<script type="application/ld+json">
 { "@context":"https://schema.org","@type":"Blog",
-  "name":"ARÓM Journal","url":"https://aromcoffee.co.th/journal.html","inLanguage":"th-TH",
+  "name":"ARÓM Journal","url":"https://gubbitkeytoday.github.io/arom-specialty-coffee/journal.html","inLanguage":"th-TH",
   "publisher":{"@type":"Organization","name":"ARÓM Specialty Coffee Roasters"},
   "blogPost":[
     {"@type":"BlogPosting","headline":"หมัก anaerobic 60 ชั่วโมง เปลี่ยนอะไรจริง ๆ","datePublished":"2026-08-12",
-     "author":{"@type":"Person","name":"Pim Siriwan"},"url":"https://aromcoffee.co.th/journal.html#anaerobic"},
+     "author":{"@type":"Person","name":"Pim Siriwan"},"url":"https://gubbitkeytoday.github.io/arom-specialty-coffee/journal.html#anaerobic"},
     {"@type":"BlogPosting","headline":"น้ำประปากรุงเทพฯ คือเหตุผลที่ V60 ของคุณจืด","datePublished":"2026-07-28",
-     "author":{"@type":"Person","name":"Nattapong Aranyakul"},"url":"https://aromcoffee.co.th/journal.html#water"},
+     "author":{"@type":"Person","name":"Nattapong Aranyakul"},"url":"https://gubbitkeytoday.github.io/arom-specialty-coffee/journal.html#water"},
     {"@type":"BlogPosting","headline":"ฤดูนี้เราจ่ายเท่าไหร่ — เปิดทั้งหมด","datePublished":"2026-07-04",
-     "author":{"@type":"Person","name":"Nattapong Aranyakul"},"url":"https://aromcoffee.co.th/journal.html#farmgate"}]}
+     "author":{"@type":"Person","name":"Nattapong Aranyakul"},"url":"https://gubbitkeytoday.github.io/arom-specialty-coffee/journal.html#farmgate"}]}
 </script>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://aromcoffee.co.th/"},
- {"@type":"ListItem","position":2,"name":"บันทึก","item":"https://aromcoffee.co.th/journal.html"}]}
+ {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/"},
+ {"@type":"ListItem","position":2,"name":"บันทึก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/journal.html"}]}
 </script>'''
 
 

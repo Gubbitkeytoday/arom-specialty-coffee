@@ -7,11 +7,11 @@ LD = '''<script type="application/ld+json">
   "@graph": [
     {
       "@type": "Organization",
-      "@id": "https://aromcoffee.co.th/#org",
+      "@id": "https://gubbitkeytoday.github.io/arom-specialty-coffee/#org",
       "name": "ARÓM Specialty Coffee Roasters",
       "alternateName": "อารมณ์ สเปเชียลตี้ คอฟฟี่",
-      "url": "https://aromcoffee.co.th/",
-      "logo": "https://aromcoffee.co.th/assets/img/favicon.svg",
+      "url": "https://gubbitkeytoday.github.io/arom-specialty-coffee/",
+      "logo": "https://gubbitkeytoday.github.io/arom-specialty-coffee/assets/img/favicon.svg",
       "foundingDate": "2019-03-01",
       "email": "hello@aromcoffee.co.th",
       "telephone": "+66-2-115-4488",
@@ -19,10 +19,10 @@ LD = '''<script type="application/ld+json">
     },
     {
       "@type": "CafeOrCoffeeShop",
-      "@id": "https://aromcoffee.co.th/#ari",
+      "@id": "https://gubbitkeytoday.github.io/arom-specialty-coffee/#ari",
       "name": "ARÓM Ari Flagship",
-      "parentOrganization": { "@id": "https://aromcoffee.co.th/#org" },
-      "image": "https://aromcoffee.co.th/assets/img/hero-bar-1920.jpg",
+      "parentOrganization": { "@id": "https://gubbitkeytoday.github.io/arom-specialty-coffee/#org" },
+      "image": "https://gubbitkeytoday.github.io/arom-specialty-coffee/assets/img/hero-bar-1920.jpg",
       "priceRange": "฿฿",
       "servesCuisine": ["Specialty Coffee", "Bakery"],
       "currenciesAccepted": "THB",
@@ -40,16 +40,16 @@ LD = '''<script type="application/ld+json">
         { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "19:00" },
         { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "08:00", "closes": "20:00" }
       ],
-      "hasMenu": "https://aromcoffee.co.th/menu.html",
+      "hasMenu": "https://gubbitkeytoday.github.io/arom-specialty-coffee/menu.html",
       "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "1264" }
     },
     {
       "@type": "WebSite",
-      "@id": "https://aromcoffee.co.th/#website",
-      "url": "https://aromcoffee.co.th/",
+      "@id": "https://gubbitkeytoday.github.io/arom-specialty-coffee/#website",
+      "url": "https://gubbitkeytoday.github.io/arom-specialty-coffee/",
       "name": "ARÓM Specialty Coffee Roasters",
       "inLanguage": ["th-TH", "en-US"],
-      "publisher": { "@id": "https://aromcoffee.co.th/#org" }
+      "publisher": { "@id": "https://gubbitkeytoday.github.io/arom-specialty-coffee/#org" }
     }
   ]
 }

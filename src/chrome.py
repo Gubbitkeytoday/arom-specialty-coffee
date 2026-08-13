@@ -2,7 +2,7 @@
 """ARÓM — shared page chrome (head, nav, drawer, footer) + helpers."""
 
 BRAND = "ARÓM"
-DOMAIN = "https://aromcoffee.co.th"
+DOMAIN = "https://gubbitkeytoday.github.io/arom-specialty-coffee"
 PHONE = "+66 2 115 4488"
 PHONE_TEL = "+6621154488"
 EMAIL = "hello@aromcoffee.co.th"

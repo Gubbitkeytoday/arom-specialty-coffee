@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /src/
 
-Sitemap: https://aromcoffee.co.th/sitemap.xml
+Sitemap: https://gubbitkeytoday.github.io/arom-specialty-coffee/sitemap.xml

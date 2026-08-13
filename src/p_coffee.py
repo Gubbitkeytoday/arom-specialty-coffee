@@ -23,8 +23,8 @@ LOTS = [
 
 LD = '''<script type="application/ld+json">
 { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://aromcoffee.co.th/"},
- {"@type":"ListItem","position":2,"name":"กาแฟของเรา","item":"https://aromcoffee.co.th/coffee.html"}]}
+ {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/"},
+ {"@type":"ListItem","position":2,"name":"กาแฟของเรา","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/coffee.html"}]}
 </script>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"HowTo",

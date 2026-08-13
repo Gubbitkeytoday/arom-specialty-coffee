@@ -133,7 +133,7 @@ LD = '''<script type="application/ld+json">
   "@type": "Menu",
   "name": "ARÓM Menu",
   "inLanguage": "th-TH",
-  "url": "https://aromcoffee.co.th/menu.html",
+  "url": "https://gubbitkeytoday.github.io/arom-specialty-coffee/menu.html",
   "hasMenuSection": [
     { "@type": "MenuSection", "name": "Espresso Bar", "hasMenuItem": [
       { "@type": "MenuItem", "name": "Espresso", "offers": { "@type": "Offer", "price": "95", "priceCurrency": "THB" } },
@@ -151,8 +151,8 @@ LD = '''<script type="application/ld+json">
 </script>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://aromcoffee.co.th/"},
- {"@type":"ListItem","position":2,"name":"เมนู","item":"https://aromcoffee.co.th/menu.html"}]}
+ {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/"},
+ {"@type":"ListItem","position":2,"name":"เมนู","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/menu.html"}]}
 </script>'''
 
 

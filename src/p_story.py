@@ -4,14 +4,14 @@ from chrome import head, nav, LOADER, FOOTER, pic
 LD = '''<script type="application/ld+json">
 { "@context":"https://schema.org","@type":"AboutPage",
   "name":"เรื่องของ ARÓM",
-  "url":"https://aromcoffee.co.th/story.html",
+  "url":"https://gubbitkeytoday.github.io/arom-specialty-coffee/story.html",
   "mainEntity":{"@type":"Organization","name":"ARÓM Specialty Coffee Roasters","foundingDate":"2019-03-01",
   "founder":[{"@type":"Person","name":"Nattapong Aranyakul"},{"@type":"Person","name":"Pim Siriwan"}]}}
 </script>
 <script type="application/ld+json">
 { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
- {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://aromcoffee.co.th/"},
- {"@type":"ListItem","position":2,"name":"เรื่องของเรา","item":"https://aromcoffee.co.th/story.html"}]}
+ {"@type":"ListItem","position":1,"name":"หน้าแรก","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/"},
+ {"@type":"ListItem","position":2,"name":"เรื่องของเรา","item":"https://gubbitkeytoday.github.io/arom-specialty-coffee/story.html"}]}
 </script>'''
 
 
