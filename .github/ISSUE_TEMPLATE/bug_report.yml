@@ -1,0 +1,42 @@
+name: 🐛 Bug Report
+description: Report a rendering defect, brew timer issue, or broken link in ARÓM
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue to improve ARÓM Specialty Coffee!
+  - type: input
+    id: browser
+    attributes:
+      label: Browser & Device
+      description: What browser and operating system were you using?
+      placeholder: Chrome 127 on Windows / Safari iOS 17
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description of the Bug
+      description: Clear summary of the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Step-by-step instructions.
+      placeholder: |
+        1. Open 'journal.html'
+        2. Click 'Start V60 Timer'
+        3. Observe audio cue timing
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened.
+    validations:
+      required: true

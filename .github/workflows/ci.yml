@@ -1,0 +1,38 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Python SSG Build & Validation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Compile Static Site
+        run: python src/build.py
+
+      - name: Validate Generated HTML Files
+        run: |
+          for file in index.html coffee.html menu.html story.html locations.html journal.html reserve.html 404.html; do
+            if [ ! -f "$file" ]; then
+              echo "❌ Missing generated file: $file"
+              exit 1
+            fi
+            echo "✅ Verified: $file"
+          done
